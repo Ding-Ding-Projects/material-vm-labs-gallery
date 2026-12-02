@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Reviewed screenshots of the Material VM Labs manager, bound to their product source revision and capture time.">
+  <title>Material VM Labs Gallery</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.55 system-ui, sans-serif; background: #f6f2f7; color: #211d24; }
+    @media (prefers-color-scheme: dark) { :root { background: #17151b; color: #f4eff7; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #5a3d91; }
+    @media (prefers-color-scheme: dark) { a { color: #d1b8ff; } }
+    .skip { position: absolute; left: -10000px; top: auto; }
+    .skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: .75rem; background: Canvas; }
+    header, main, footer { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
+    header { padding: 3rem 0 1.5rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.05; margin: 0 0 .75rem; }
+    .intro { max-width: 70ch; }
+    .provenance { border-left: .25rem solid #7453ad; padding: .75rem 1rem; background: color-mix(in srgb, CanvasText 6%, Canvas); border-radius: .25rem .9rem .9rem .25rem; overflow-wrap: anywhere; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1.25rem; padding: 1rem 0 3rem; }
+    figure { margin: 0; border-radius: 1rem; overflow: hidden; background: color-mix(in srgb, CanvasText 5%, Canvas); box-shadow: 0 2px 12px #0002; }
+    figure img { display: block; width: 100%; height: auto; background: #eee; }
+    figcaption { padding: 1rem; }
+    figcaption h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+    figcaption p { margin: .3rem 0; }
+    .meta { font-size: .92rem; opacity: .88; }
+    footer { padding: 0 0 2rem; }
+    :focus-visible { outline: 3px solid #865fd0; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#captures">Skip to the gallery</a>
+  <header>
+    <p><a href="https://github.com/Ding-Ding-Projects/material-vm-labs">Material VM Labs source</a></p>
+    <h1>Material VM Labs Gallery</h1>
+    <p class="intro">Three real captures from the built manager show the Machines workspace, its narrow layout, and the command palette. The machine cards contain sample records in a throwaway state folder; they do not depict a live host.</p>
+    <div class="provenance">
+      <strong>Capture set provenance</strong><br>
+      Product source: <a href="https://github.com/Ding-Ding-Projects/material-vm-labs/commit/a2a80705fe9d8a6c9334c5d80db1201a854d3fa6"><code>a2a80705fe9d8a6c9334c5d80db1201a854d3fa6</code></a><br>
+      Captured: 2026-11-25 11:22:30 UTC-05:00 (America/Toronto)<br>
+      Source records: <a href="https://github.com/Ding-Ding-Projects/material-vm-labs/blob/main/README.md#screenshots">current README screenshots</a> · <a href="https://github.com/Ding-Ding-Projects/material-vm-labs/commit/5eb23f8b0262859143abd410c293f1e7301339df">capture files added</a>
+    </div>
+  </header>
+  <main id="captures" aria-label="Reviewed screenshots">
+    <section class="grid">
+      <figure>
+        <a href="images/manager-machines.png"><img src="images/manager-machines.png" alt="Material VM Labs manager Machines workspace with five sample machine cards, all shown as idle or unavailable."></a>
+        <figcaption><h2>Machines workspace</h2><p>Desktop layout with five sample records and their current status labels.</p><p class="meta">1920 × 1920 pixels · light theme · sample data</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/manager-phone.png"><img src="images/manager-phone.png" alt="Material VM Labs manager Machines workspace in a 390-pixel-wide layout with bottom navigation."></a>
+        <figcaption><h2>Narrow layout</h2><p>The same sample workspace arranged for a 390-pixel-wide viewport.</p><p class="meta">780 × 1688 pixels · light theme · sample data</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/manager-palette.png"><img src="images/manager-palette.png" alt="Material VM Labs command palette open over the sample Machines workspace."></a>
+        <figcaption><h2>Command palette</h2><p>Keyboard navigation and page choices over the sample workspace.</p><p class="meta">1920 × 1920 pixels · light theme · sample data</p></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer><p>Images are unchanged copies of the captures in the public source repository. Capture timestamps are taken from the visible app provenance, not filesystem dates.</p></footer>
+</body>
+</html>
