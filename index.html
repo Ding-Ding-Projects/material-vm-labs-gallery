@@ -37,7 +37,7 @@
   <header>
     <p><a href="https://github.com/Ding-Ding-Projects/material-vm-labs">Material VM Labs source</a></p>
     <h1>Material VM Labs Gallery</h1>
-    <p class="intro">Three real captures from the built manager show the Machines workspace, its narrow layout, and the command palette. The machine cards contain sample records in a throwaway state folder; they do not depict a live host.</p>
+    <p class="intro">Three real captures from the built manager show the Machines workspace, its narrow layout, and the command palette. The machine cards contain sample records in a throwaway state folder; they do not depict a live host. Below them, renderer captures of the web app builder show its studio, version compare, project manager, narrow layout and dark theme.</p>
     <div class="provenance">
       <strong>Capture set provenance</strong><br>
       Product source: <a href="https://github.com/Ding-Ding-Projects/material-vm-labs/commit/a2a80705fe9d8a6c9334c5d80db1201a854d3fa6"><code>a2a80705fe9d8a6c9334c5d80db1201a854d3fa6</code></a><br>
@@ -60,7 +60,36 @@
         <figcaption><h2>Command palette</h2><p>Keyboard navigation and page choices over the sample workspace.</p><p class="meta">1920 × 1920 pixels · light theme · sample data</p></figcaption>
       </figure>
     </section>
+    <h2 id="web-builder" style="margin-top:2rem">Web app builder</h2>
+    <div class="provenance">
+      <strong>Capture set provenance</strong><br>
+      Product source: <a href="https://github.com/Ding-Ding-Projects/material-vm-labs/commit/ca6150b15d009862f7ec4181ffd5deddcd52db97"><code>ca6150b15d009862f7ec4181ffd5deddcd52db97</code></a><br>
+      Captured: 2026-12-10T16:59:54.003Z (UTC)<br>
+      Method: rendered from the renderer source in headless Chromium with stand-in bridges and a sample project, by <code>scripts/capture-gallery.mjs</code>. These are not captures of the packaged app and do not depict a live host. <a href="images/web-builder/provenance.json">provenance.json</a>
+    </div>
+    <section class="grid" aria-label="Web app builder captures">
+      <figure>
+        <a href="images/web-builder/web-builder-studio.png"><img src="images/web-builder/web-builder-studio.png" alt="Web app builder studio: element list and layers on the left, a landing page with its hero selected on the canvas, and the inspector with the Content group on the right." loading="lazy"></a>
+        <figcaption><h2>The studio with the sample landing page and its hero selected</h2><p class="meta">2880 × 2000 pixels · light theme · 1440 × 1000 window at 2× · sample project</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/web-builder/web-builder-compare.png"><img src="images/web-builder/web-builder-compare.png" alt="Versions dialog comparing version 1 with the working copy side by side; the right preview shows the changed hero title." loading="lazy"></a>
+        <figcaption><h2>Two versions compared side by side, with the element change list below</h2><p class="meta">2880 × 2000 pixels · light theme · 1440 × 1000 window at 2× · sample project</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/web-builder/web-builder-projects.png"><img src="images/web-builder/web-builder-projects.png" alt="All projects dialog with a project card showing a live preview of its home page, its versions and actions." loading="lazy"></a>
+        <figcaption><h2>The project manager with a live preview of the project</h2><p class="meta">2880 × 2000 pixels · light theme · 1440 × 1000 window at 2× · sample project</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/web-builder/web-builder-phone.png"><img src="images/web-builder/web-builder-phone.png" alt="Web app builder at a 390-pixel-wide window: the toolbar and element list stack in one column." loading="lazy"></a>
+        <figcaption><h2>The studio in a 390-pixel-wide window</h2><p class="meta">780 × 1688 pixels · light theme · 390 × 844 window at 2× · sample project</p></figcaption>
+      </figure>
+      <figure>
+        <a href="images/web-builder/web-builder-dark.png"><img src="images/web-builder/web-builder-dark.png" alt="Web app builder studio in the dark theme with the sample landing page on the canvas." loading="lazy"></a>
+        <figcaption><h2>The studio in the dark theme</h2><p class="meta">2880 × 2000 pixels · dark theme · 1440 × 1000 window at 2× · sample project</p></figcaption>
+      </figure>
+    </section>
   </main>
-  <footer><p>Images are unchanged copies of the captures in the public source repository. Capture timestamps are taken from the visible app provenance, not filesystem dates.</p></footer>
+  <footer><p>The manager images are unchanged copies of the captures in the public source repository; their timestamps are taken from the visible app provenance. The web app builder images are unedited output of the capture script, with their source commit and capture time in provenance.json.</p></footer>
 </body>
 </html>
